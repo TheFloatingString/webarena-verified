@@ -25,6 +25,7 @@ dependencies = [
     "jsonpath-ng==1.7.0",
     "compact-json==1.8.1",
     "thefuzz>=0.22.1",
+    "anthropic>=0.32.0",
 ]
 
 [project.optional-dependencies]
